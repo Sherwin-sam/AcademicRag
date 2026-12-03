@@ -1,0 +1,13 @@
+torch
+transformers
+accelerate
+chromadb
+groq
+sentence-transformers
+gradio
+pdfplumber
+pytesseract
+easyocr
+numpy
+pdf2image
+Pillow
